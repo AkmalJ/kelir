@@ -1,4 +1,5 @@
-// LANTERN POST 2 entry (Node 22, standard library only): the game is this directory's
+// KELIR entry (Node 22, standard library only): the dalang is gone and his shadow
+// hunts you through the dark padepokan across 8,640 nights; the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
